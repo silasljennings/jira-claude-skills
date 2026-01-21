@@ -1,6 +1,7 @@
 ---
 description: Log time to a ticket
 argument-hint: [TICKET-KEY] [TIME]
+model: haiku
 allowed-tools: Bash, AskUserQuestion
 ---
 

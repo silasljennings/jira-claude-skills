@@ -1,6 +1,7 @@
 ---
 description: Search for tickets
 argument-hint: [JQL-query]
+model: haiku
 allowed-tools: Bash, AskUserQuestion
 ---
 

@@ -1,6 +1,7 @@
 ---
 description: Change a ticket's status
 argument-hint: [TICKET-KEY] [status]
+model: haiku
 allowed-tools: Bash, AskUserQuestion
 ---
 

@@ -1,6 +1,7 @@
 ---
 description: View a ticket or list your work
 argument-hint: [TICKET-KEY]
+model: haiku
 allowed-tools: Bash
 ---
 
