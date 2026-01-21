@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# User-specific config (these are stored in ~/.config/jira-claude/, not here)
+# But just in case someone copies them here by mistake:
+credentials
+projects.txt
+
+# Plans (stored in ~/.claude/plans/, not here)
+plans/
