@@ -42,9 +42,9 @@ jira_acli.sh config-creds <JIRA_SITE> <EMAIL> <API_TOKEN>
 
 ```bash
 # In Claude Code:
-/jira-config add TEL        # Add a project to your list
-/jira-config add DEVOPS     # Add another project
-/jira-project TEL           # Set TEL as the active project
+/jira-config add <PROJECT_KEY>     # Add a project to your list
+/jira-config add <PROJECT_KEY>     # Add another project
+/jira-project <PROJECT_KEY>        # Set as the active project
 ```
 
 All commands run against the **active project** only. Switch projects anytime with `/jira-project`.
